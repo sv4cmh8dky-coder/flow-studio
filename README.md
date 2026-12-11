@@ -1,29 +1,78 @@
-# Flow Studio — Yoga & Pilates
+# Flow Yoga & Pilates Studio
 
-Independent fictional responsive business website portfolio demo. Open `index.html` in a modern browser or deploy the files to GitHub Pages. No build dependencies required. Internet access is required for contact form submission.
+A responsive, multi-page website for a fictional yoga and Pilates studio, combining elegant design with interactive customer-facing functionality.
+
+## Live Website
+
+https://sv4cmh8dky-coder.github.io/flow-studio/
 
 ## Features
-- Responsive navigation, classes, memberships and instructor carousel
-- Six-image studio and practice gallery with individual detail dialogs, descriptive text and Escape to close
-- Contact form with optional detailed message, native validation and Formspree submission, success and error feedback
-- Basic page metadata and optimized local JPEG images
 
-## Editing
-Edit text and gallery captions and data-description attributes in `index.html`, styling in `style.css`, and interactions in `script.js`. Images are stored in `assets/`.
+- Nine dedicated pages with consistent navigation
+- Dynamic opening hours and open/closed status
+- Interactive weekly class timetable
+- Filters by week, day, class and instructor
+- Online class registration requests
+- Membership plans and trial class enquiries
+- Workshops, events and studio announcements
+- Centralised contact form with automatic enquiry selection
+- Email format validation and Formspree integration
+- Interactive image gallery
+- Expandable class details and FAQs
+- Responsive design
 
-All images are AI-generated concept imagery, not photographs of actual clients or events. Studio, instructors and prices are fictional; Düsseldorf is an illustrative location. The form sends enquiries to the portfolio owner, not to an operating studio.
+## Technologies
 
-## Contact form
-The endpoint is configured in the form action in `index.html`. Formspree handles submission and email routing. Verify recipient settings and test from the deployed site before relying on delivery. No live submission was performed during this update.
+- HTML5
+- CSS3
+- JavaScript
+- Formspree
+- GitHub Pages
 
-## V8 upgrade
-New generated male Pilates hero, Berlin-time opening hours, current/next week timetable and filters, class details, registration requests, workshops, news, trial class and FAQ. Timetable and workshops are fictional example content, not live availability. Registration uses the existing Formspree endpoint; no automatic reservation, account, payment or capacity tracking. Existing gallery assets and prices retained. The previously requested gallery note removal is carried forward. To test locally, run `python3 -m http.server 8000` in this folder and open http://localhost:8000. Test actual email delivery only with the owner's permission. Free service limits apply.
+## Screenshots
 
-## V9
-Nine separate pages with shared navigation, no duplicate page links in the footer or homepage. Class, membership/pass and workshop requests live on their respective pages; general enquiries on Contact. Existing Formspree endpoint retained. All requests require manual confirmation. Sample schedules and events are fictional. Run `python3 -m http.server 8000` from this folder.
+### Homepage
+![Homepage](screenshots/01-homepage.png)
 
-## V10
-Expanded the homepage with a welcome introduction, studio benefits, studio experience and a workshop highlight. Reuses the existing studio photograph. All other pages and JavaScript are unchanged.
+### Studio Experience
+![Studio Experience](screenshots/02-studio-experience.png)
 
-## V12
-Homepage and About formatting; fictional studio history from 1997; timetable uses compatible DOM methods; membership and workshop enquiries redirect to Contact with interest preselected.
+### About Us
+![About Us](screenshots/03-about-us.png)
+
+### Classes
+![Classes](screenshots/04-classes.png)
+
+### Interactive Timetable
+![Timetable](screenshots/05-interactive-timetable.png)
+
+### Membership
+![Membership](screenshots/06-membership.png)
+
+### Events
+![Events](screenshots/07-events.png)
+
+### Contact
+![Contact](screenshots/08-contact.png)
+
+### Frequently Asked Questions
+![FAQs](screenshots/09-faq.png)
+
+### Gallery
+![Gallery](screenshots/10-gallery.png)
+
+## Run Locally
+
+Clone or download the repository and run:
+
+```bash
+python3 -m http.server 8000
+```
+
+Open http://localhost:8000 in your browser.
+
+## Project Information
+
+This independent portfolio project demonstrates responsive web development, interactive scheduling and customer enquiry workflows.
+
+The studio, its history, instructors and schedules are fictional. The website uses AI-generated concept imagery. Class registration requests require manual confirmation; no automatic reservations or online payments are processed.
