@@ -15,3 +15,15 @@ All images are AI-generated concept imagery, not photographs of actual clients o
 
 ## Contact form
 The endpoint is configured in the form action in `index.html`. Formspree handles submission and email routing. Verify recipient settings and test from the deployed site before relying on delivery. No live submission was performed during this update.
+
+## V8 upgrade
+New generated male Pilates hero, Berlin-time opening hours, current/next week timetable and filters, class details, registration requests, workshops, news, trial class and FAQ. Timetable and workshops are fictional example content, not live availability. Registration uses the existing Formspree endpoint; no automatic reservation, account, payment or capacity tracking. Existing gallery assets and prices retained. The previously requested gallery note removal is carried forward. To test locally, run `python3 -m http.server 8000` in this folder and open http://localhost:8000. Test actual email delivery only with the owner's permission. Free service limits apply.
+
+## V9
+Nine separate pages with shared navigation, no duplicate page links in the footer or homepage. Class, membership/pass and workshop requests live on their respective pages; general enquiries on Contact. Existing Formspree endpoint retained. All requests require manual confirmation. Sample schedules and events are fictional. Run `python3 -m http.server 8000` from this folder.
+
+## V10
+Expanded the homepage with a welcome introduction, studio benefits, studio experience and a workshop highlight. Reuses the existing studio photograph. All other pages and JavaScript are unchanged.
+
+## V12
+Homepage and About formatting; fictional studio history from 1997; timetable uses compatible DOM methods; membership and workshop enquiries redirect to Contact with interest preselected.
